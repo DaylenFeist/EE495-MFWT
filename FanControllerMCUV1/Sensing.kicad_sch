@@ -1647,7 +1647,7 @@
 		)
 		(uuid "ff7b60d7-6941-473d-bd3f-846710acce62")
 	)
-	(global_label "Current_Amp6"
+	(global_label "Current_Amp5"
 		(shape input)
 		(at 152.4 73.66 0)
 		(fields_autoplaced yes)
@@ -1657,7 +1657,7 @@
 			)
 			(justify left)
 		)
-		(uuid "001422e2-18da-4abe-b443-a2ec19ea4adb")
+		(uuid "049c2972-bd62-48d6-a41c-842160be4d9c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 168.4479 73.66 0)
 			(hide yes)
@@ -1692,30 +1692,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "fan10_RTN"
-		(shape input)
-		(at 220.98 71.12 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0fc08fae-0aae-4ce1-b04e-362f09c40765")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 209.2864 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -1767,30 +1743,6 @@
 			)
 		)
 	)
-	(global_label "fan1_RTN"
-		(shape input)
-		(at 44.45 45.72 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1938e944-1091-4ed4-a945-fd9ab01c841c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 32.6959 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "Volt_Sample6_Reduced"
 		(shape input)
 		(at 237.49 190.5 90)
@@ -1815,6 +1767,30 @@
 			)
 		)
 	)
+	(global_label "Current_Amp2"
+		(shape input)
+		(at 63.5 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1b9dbbed-e5e9-4f04-a33b-fdda5fd4c26a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.5479 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "fan10_TACH"
 		(shape input)
 		(at 93.98 177.8 0)
@@ -1828,6 +1804,30 @@
 		(uuid "1e020a96-e107-4a07-b8c7-2e866c743e37")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 108.0322 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Current_Amp1"
+		(shape input)
+		(at 63.5 73.66 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "229a643d-51f6-4602-84f0-ad24660e9142")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.5479 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1959,6 +1959,30 @@
 			)
 		)
 	)
+	(global_label "fan9_RTN"
+		(shape input)
+		(at 220.98 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "388313e8-0a17-45b7-b441-8c893def510d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 209.2864 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "fan11_TACH"
 		(shape input)
 		(at 93.98 175.26 0)
@@ -2031,30 +2055,6 @@
 			)
 		)
 	)
-	(global_label "fan2_RTN"
-		(shape input)
-		(at 44.45 71.12 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3fd37ddd-a25a-422a-89c3-62e85b135f14")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 32.7564 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "Volt_Sample10_Reduced"
 		(shape input)
 		(at 317.5 190.5 90)
@@ -2103,6 +2103,30 @@
 			)
 		)
 	)
+	(global_label "fan2_RTN"
+		(shape input)
+		(at 44.45 45.72 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4d79a7a9-dd64-4abc-81ad-2beab6300b8b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 32.7564 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "fan11_RTN"
 		(shape input)
 		(at 220.98 96.52 180)
@@ -2124,6 +2148,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "Current_Amp9"
+		(shape input)
+		(at 240.03 73.66 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "51b78a10-2d3a-4cd1-a1ab-993e296236ac")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 256.0779 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -2199,30 +2247,6 @@
 			)
 		)
 	)
-	(global_label "Current_Amp2"
-		(shape input)
-		(at 63.5 73.66 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6a3bdc47-b9c2-4a19-b630-702a13c29fbc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 79.5479 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "Volt_Sample12_Reduced"
 		(shape input)
 		(at 356.87 189.23 90)
@@ -2247,19 +2271,19 @@
 			)
 		)
 	)
-	(global_label "Current_Amp5"
+	(global_label "fan1_RTN"
 		(shape input)
-		(at 152.4 48.26 0)
+		(at 44.45 71.12 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "71b69ee6-2e4e-4ebe-95af-dd6446433f04")
+		(uuid "733fc3b8-2bc5-40ef-a3b8-a4490d0de75e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 168.4479 48.26 0)
+			(at 32.6959 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2267,7 +2291,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -2308,6 +2332,30 @@
 		(uuid "79f75187-6d33-403d-83fa-118e98029d3c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 106.8227 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Current_Amp6"
+		(shape input)
+		(at 152.4 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7e5418d7-b33c-437c-8293-00cc2c2041fd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 168.4479 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2412,6 +2460,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "fan5_RTN"
+		(shape input)
+		(at 133.35 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "95ebabcc-2ca8-4484-b562-5d829d5bef44")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.6564 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -2535,30 +2607,6 @@
 			)
 		)
 	)
-	(global_label "fan5_RTN"
-		(shape input)
-		(at 133.35 45.72 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a2b9bff4-1314-43ca-9b9b-b1fb4127dd98")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.6564 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "fan4_48V"
 		(shape input)
 		(at 189.23 179.07 90)
@@ -2679,6 +2727,30 @@
 			)
 		)
 	)
+	(global_label "Current_Amp10"
+		(shape input)
+		(at 240.03 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b8722c72-18c6-49ef-a710-369fbb5771d9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 256.0779 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "Current_Amp3"
 		(shape input)
 		(at 63.5 99.06 0)
@@ -2727,30 +2799,6 @@
 			)
 		)
 	)
-	(global_label "fan6_RTN"
-		(shape input)
-		(at 133.35 71.12 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cacf5440-fcfc-4884-a438-474d40b152ed")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.6564 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "Volt_Sample3_Reduced"
 		(shape input)
 		(at 176.53 190.5 90)
@@ -2764,30 +2812,6 @@
 		(uuid "cba6ec94-907c-4b16-9ce8-45fd82050683")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 176.53 165.8042 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "Current_Amp9"
-		(shape input)
-		(at 240.03 48.26 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d086bfd0-d4a7-44bb-94fe-9abf6283a713")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.0779 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2847,6 +2871,30 @@
 			)
 		)
 	)
+	(global_label "fan6_RTN"
+		(shape input)
+		(at 133.35 45.72 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d921aa91-9144-4587-b961-46588e3ef2c7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.6564 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "Current_Amp8"
 		(shape input)
 		(at 152.4 124.46 0)
@@ -2860,30 +2908,6 @@
 		(uuid "dab54293-ada9-4854-b8be-64292b442667")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 168.4479 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "Current_Amp1"
-		(shape input)
-		(at 63.5 48.26 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dc25e89b-bffc-41c5-bec8-3c3ce637cd11")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 79.5479 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2967,19 +2991,19 @@
 			)
 		)
 	)
-	(global_label "Current_Amp10"
+	(global_label "fan10_RTN"
 		(shape input)
-		(at 240.03 73.66 0)
+		(at 220.98 45.72 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "ed6d0f27-02d0-4ced-893d-0084f19d6639")
+		(uuid "e085574a-4b23-4f83-97c1-096758bbda80")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.0779 73.66 0)
+			(at 209.2864 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2987,7 +3011,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3012,30 +3036,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "fan9_RTN"
-		(shape input)
-		(at 220.98 45.72 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f302824e-c665-4227-b3bb-7d514c727fcf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 209.2864 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -3331,7 +3331,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0d774db2-8a78-4368-900e-f6dbe9e2f6fb")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR0116"
 			(at 175.26 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -3391,7 +3391,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR092")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -3409,7 +3409,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "157f5415-9a12-429a-b8a3-39ecd0f83b4a")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR0111"
 			(at 133.35 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -3469,7 +3469,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR087")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -3486,7 +3486,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "179d0187-b101-4234-9106-1561696e6589")
-		(property "Reference" "R54"
+		(property "Reference" "R90"
 			(at 327.406 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3550,7 +3550,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R54")
+					(reference "R90")
 					(unit 1)
 				)
 			)
@@ -3567,7 +3567,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "19c712a6-6876-4990-a607-c9f753c0f411")
-		(property "Reference" "R55"
+		(property "Reference" "R91"
 			(at 327.406 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3631,7 +3631,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R55")
+					(reference "R91")
 					(unit 1)
 				)
 			)
@@ -3649,7 +3649,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1b7c050b-d9b8-4605-9ef9-370995ed1ac1")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR0125"
 			(at 262.89 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3709,7 +3709,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR0101")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -3726,7 +3726,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1cf46d3a-0947-4d4e-b35f-ab5484631df6")
-		(property "Reference" "R25"
+		(property "Reference" "R61"
 			(at 49.276 187.452 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3790,7 +3790,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R25")
+					(reference "R61")
 					(unit 1)
 				)
 			)
@@ -3807,7 +3807,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "272073df-df4b-4087-8cfa-7030a8e49591")
-		(property "Reference" "R57"
+		(property "Reference" "R93"
 			(at 348.996 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3871,7 +3871,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R57")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -3889,7 +3889,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "28b848f5-767f-462d-a38e-4782cd5f0a80")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR098"
 			(at 53.34 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -3949,7 +3949,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR074")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -4082,7 +4082,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2daee65a-5f70-42bb-9cc9-451b1a4523eb")
-		(property "Reference" "R56"
+		(property "Reference" "R92"
 			(at 348.996 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4146,7 +4146,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R56")
+					(reference "R92")
 					(unit 1)
 				)
 			)
@@ -4164,7 +4164,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e840f99-0440-44e0-b84a-c011117e4b32")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR0115"
 			(at 175.26 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4224,7 +4224,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR091")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -4358,7 +4358,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2fd660c3-aae6-4ff0-980f-987e874d194a")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR0114"
 			(at 167.64 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -4418,7 +4418,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR090")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -4552,7 +4552,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41cd5c92-b822-4dbb-a355-78b4a7802096")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR0113"
 			(at 149.86 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -4612,7 +4612,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR089")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -4630,7 +4630,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45d29fbe-0f23-4bdd-8d2f-704cb6189a3a")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR091"
 			(at 38.1 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -4690,7 +4690,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR067")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -4707,7 +4707,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "486ab7da-5cf7-4135-b251-737930d8bfff")
-		(property "Reference" "R45"
+		(property "Reference" "R81"
 			(at 229.616 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4771,7 +4771,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R45")
+					(reference "R81")
 					(unit 1)
 				)
 			)
@@ -4788,7 +4788,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "49d13ee8-2955-4dd6-b7bf-33ff2763423e")
-		(property "Reference" "R26"
+		(property "Reference" "R62"
 			(at 54.356 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4852,7 +4852,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R26")
+					(reference "R62")
 					(unit 1)
 				)
 			)
@@ -4869,7 +4869,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ce3a26a-cdb8-4d5d-813e-d78ca8590858")
-		(property "Reference" "R46"
+		(property "Reference" "R82"
 			(at 247.396 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4933,7 +4933,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R46")
+					(reference "R82")
 					(unit 1)
 				)
 			)
@@ -4951,7 +4951,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d24977b-f193-494b-af78-cb32b0d28a29")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR0109"
 			(at 133.35 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5011,7 +5011,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR085")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -5029,7 +5029,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4f58aad3-134e-4504-9e8c-85e76daa9619")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR0127"
 			(at 267.97 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -5089,7 +5089,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR0103")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -5107,7 +5107,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "527af6d4-ea20-4e4a-81fe-e9bb1d8ddf31")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR0118"
 			(at 209.55 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -5167,7 +5167,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR094")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -5184,7 +5184,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "536fb6a7-ae88-45a1-af20-da1b3f2c21cc")
-		(property "Reference" "R39"
+		(property "Reference" "R75"
 			(at 168.656 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5248,7 +5248,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R39")
+					(reference "R75")
 					(unit 1)
 				)
 			)
@@ -5266,7 +5266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "554a4cbf-470f-434e-9cc9-cc4e76bb3ba1")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR0102"
 			(at 73.66 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -5326,7 +5326,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR078")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -5343,7 +5343,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c773b52-cbc4-498c-afd8-d0310284915d")
-		(property "Reference" "R29"
+		(property "Reference" "R65"
 			(at 69.596 177.292 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5407,7 +5407,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R29")
+					(reference "R65")
 					(unit 1)
 				)
 			)
@@ -5424,7 +5424,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ddb9d46-733b-4402-ae89-c46a57738216")
-		(property "Reference" "R41"
+		(property "Reference" "R77"
 			(at 190.246 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5488,7 +5488,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R41")
+					(reference "R77")
 					(unit 1)
 				)
 			)
@@ -5505,7 +5505,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "61affe2a-9288-40f9-bf62-546e7ac6788b")
-		(property "Reference" "R32"
+		(property "Reference" "R68"
 			(at 84.836 169.672 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5569,7 +5569,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R32")
+					(reference "R68")
 					(unit 1)
 				)
 			)
@@ -5587,7 +5587,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "624998b4-041c-4cb6-9447-11eabbf01145")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR0128"
 			(at 289.56 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -5647,7 +5647,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR0104")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -5665,7 +5665,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "624ea2bc-a108-44fe-9831-2635922d2c83")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR0100"
 			(at 63.5 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -5725,7 +5725,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR076")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -5743,7 +5743,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62fd12dd-c408-46b3-b36b-e94056d746d7")
-		(property "Reference" "#PWR099"
+		(property "Reference" "#PWR0123"
 			(at 228.6 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -5803,7 +5803,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR099")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -5820,7 +5820,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "639b7321-95b5-4fff-a6b5-df8205cbaf7b")
-		(property "Reference" "R33"
+		(property "Reference" "R69"
 			(at 89.916 167.132 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5884,7 +5884,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R33")
+					(reference "R69")
 					(unit 1)
 				)
 			)
@@ -5901,7 +5901,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63eb5636-f6ab-48f7-90ae-30170e37a5e3")
-		(property "Reference" "R52"
+		(property "Reference" "R88"
 			(at 309.626 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5965,7 +5965,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R52")
+					(reference "R88")
 					(unit 1)
 				)
 			)
@@ -5983,7 +5983,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "644b4a7e-563d-41f0-8230-72781a8b62f8")
-		(property "Reference" "#PWR0100"
+		(property "Reference" "#PWR0124"
 			(at 246.38 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -6043,7 +6043,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR0100")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -6061,7 +6061,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66f3e866-20d6-4478-8bf6-2e31b14e504f")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR0101"
 			(at 68.58 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -6121,7 +6121,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR077")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -6139,7 +6139,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67a4293f-c45d-490e-a7fd-df1927eb2318")
-		(property "Reference" "#PWR098"
+		(property "Reference" "#PWR0122"
 			(at 220.98 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6199,7 +6199,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR098")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -6217,7 +6217,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a76d258-95b1-4e37-82aa-3575d0c7560e")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR099"
 			(at 58.42 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -6277,7 +6277,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR075")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -6294,7 +6294,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e76b662-43bd-43a9-91f0-09b326ff10f6")
-		(property "Reference" "R24"
+		(property "Reference" "R60"
 			(at 44.196 189.992 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6358,7 +6358,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R24")
+					(reference "R60")
 					(unit 1)
 				)
 			)
@@ -6375,7 +6375,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "71381180-eadf-466a-8172-29a783db5f4c")
-		(property "Reference" "R30"
+		(property "Reference" "R66"
 			(at 74.676 174.752 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6439,7 +6439,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R30")
+					(reference "R66")
 					(unit 1)
 				)
 			)
@@ -6457,7 +6457,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "71ed89d0-bfe4-4965-9b54-e52d2f78ffc0")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR0129"
 			(at 308.61 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -6517,7 +6517,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR0105")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -6651,7 +6651,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75c96f68-6100-444a-aff2-26951dacbedb")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR0120"
 			(at 220.98 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6711,7 +6711,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR096")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -6728,7 +6728,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79c591ba-fd38-48f1-8043-060b35187e18")
-		(property "Reference" "R22"
+		(property "Reference" "R58"
 			(at 34.036 195.072 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6792,7 +6792,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R22")
+					(reference "R58")
 					(unit 1)
 				)
 			)
@@ -6809,7 +6809,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ae17337-58fe-478c-aa06-1467228f5765")
-		(property "Reference" "R28"
+		(property "Reference" "R64"
 			(at 64.516 179.832 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6873,7 +6873,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R28")
+					(reference "R64")
 					(unit 1)
 				)
 			)
@@ -6890,7 +6890,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7af0d142-9b86-425e-aad5-3b63b440d707")
-		(property "Reference" "R43"
+		(property "Reference" "R79"
 			(at 210.566 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6954,7 +6954,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R43")
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -6972,7 +6972,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80a9a777-17fa-46c7-b58b-3e17eee0c7cf")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR0105"
 			(at 86.36 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7032,7 +7032,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR081")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -7049,7 +7049,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "847398f9-8147-4346-bbe1-f7eddd8b6fe0")
-		(property "Reference" "R37"
+		(property "Reference" "R73"
 			(at 150.876 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7113,7 +7113,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R37")
+					(reference "R73")
 					(unit 1)
 				)
 			)
@@ -7247,7 +7247,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "860178a1-262a-43d6-b285-55abb2a9c15b")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR097"
 			(at 48.26 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -7307,7 +7307,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR073")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -7325,7 +7325,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a9588ec-36d1-43a8-9718-a14c23c70681")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR0108"
 			(at 130.81 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -7385,7 +7385,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR084")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -7402,7 +7402,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "927e7382-2495-4776-9ec2-3974951edbe3")
-		(property "Reference" "R53"
+		(property "Reference" "R89"
 			(at 309.626 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7466,7 +7466,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R53")
+					(reference "R89")
 					(unit 1)
 				)
 			)
@@ -7483,7 +7483,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9941a737-48f6-4486-99d1-50909b1d60a8")
-		(property "Reference" "R50"
+		(property "Reference" "R86"
 			(at 290.576 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7547,7 +7547,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R50")
+					(reference "R86")
 					(unit 1)
 				)
 			)
@@ -7564,7 +7564,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a04eaac-3522-4429-b555-91eaf2dbede9")
-		(property "Reference" "R48"
+		(property "Reference" "R84"
 			(at 268.986 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7628,7 +7628,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R48")
+					(reference "R84")
 					(unit 1)
 				)
 			)
@@ -7645,7 +7645,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e36a153-6ed4-42ca-b681-bc5899b0268b")
-		(property "Reference" "R42"
+		(property "Reference" "R78"
 			(at 210.566 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7709,7 +7709,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R42")
+					(reference "R78")
 					(unit 1)
 				)
 			)
@@ -7727,7 +7727,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a47b917c-8f2a-460b-a0db-ca0606541183")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR0131"
 			(at 347.98 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -7787,7 +7787,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR0107")
+					(reference "#PWR0131")
 					(unit 1)
 				)
 			)
@@ -7805,7 +7805,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aeba35b7-4f78-4c95-9119-4992b6df1809")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR0107"
 			(at 88.9 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -7865,7 +7865,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR083")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -8115,7 +8115,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8a9cd14-8273-4249-a423-5176a98da626")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR090"
 			(at 33.02 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -8175,7 +8175,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR066")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -8192,7 +8192,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb4f5d53-c6ef-4fbd-8b6d-49e6d0a457c6")
-		(property "Reference" "R44"
+		(property "Reference" "R80"
 			(at 229.616 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8256,7 +8256,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R44")
+					(reference "R80")
 					(unit 1)
 				)
 			)
@@ -8505,7 +8505,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf85d4ef-34a1-4afd-a312-c4989737bf98")
-		(property "Reference" "R31"
+		(property "Reference" "R67"
 			(at 79.756 172.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8569,7 +8569,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R31")
+					(reference "R67")
 					(unit 1)
 				)
 			)
@@ -8587,7 +8587,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bfbab1fc-eb9d-4cfb-b583-3d4ce3fcb0cb")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR0106"
 			(at 86.36 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8647,7 +8647,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR082")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -8665,7 +8665,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bfc30a16-f357-431e-b32b-60315858e107")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR0110"
 			(at 133.35 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8725,7 +8725,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR086")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -8743,7 +8743,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c02a6404-8467-4e51-8fb6-3429c5cf7667")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR095"
 			(at 44.45 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8803,7 +8803,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR071")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -8821,7 +8821,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2257015-c737-4175-ac50-2e0f638534dc")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR0119"
 			(at 220.98 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8881,7 +8881,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR095")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -9016,7 +9016,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c65fb3be-ca91-4d15-bdb3-7ba1b8e5d5b6")
-		(property "Reference" "R27"
+		(property "Reference" "R63"
 			(at 59.436 182.372 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9080,7 +9080,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R27")
+					(reference "R63")
 					(unit 1)
 				)
 			)
@@ -9097,7 +9097,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6bd89cd-1dfd-43bd-99db-b6b77280d75a")
-		(property "Reference" "R51"
+		(property "Reference" "R87"
 			(at 290.576 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9161,7 +9161,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R51")
+					(reference "R87")
 					(unit 1)
 				)
 			)
@@ -9295,7 +9295,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ccc94ff5-1f9e-44c3-ad38-c47c4438a0e0")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR093"
 			(at 44.45 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9355,7 +9355,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR069")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -9372,7 +9372,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd3f0707-e1e1-495d-81a0-2eb73912abfe")
-		(property "Reference" "R49"
+		(property "Reference" "R85"
 			(at 268.986 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9436,7 +9436,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R49")
+					(reference "R85")
 					(unit 1)
 				)
 			)
@@ -9454,7 +9454,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf583ea6-23bf-4f6a-a757-5c8ba920e9b9")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR092"
 			(at 43.18 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -9514,7 +9514,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR068")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -9767,7 +9767,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dfae46fa-7ca0-4653-95e3-ba1df6d72c7e")
-		(property "Reference" "R47"
+		(property "Reference" "R83"
 			(at 247.396 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9831,7 +9831,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R47")
+					(reference "R83")
 					(unit 1)
 				)
 			)
@@ -9848,7 +9848,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dfbd0e6b-3e62-4375-a508-3e9b22ac9fc9")
-		(property "Reference" "R35"
+		(property "Reference" "R71"
 			(at 131.826 196.342 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9912,7 +9912,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R35")
+					(reference "R71")
 					(unit 1)
 				)
 			)
@@ -9930,7 +9930,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e0df26b4-9d66-4654-81ea-cb135e005b05")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR0112"
 			(at 133.35 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9990,7 +9990,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR088")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -10008,7 +10008,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e24d5bca-eccc-46a4-b865-635e3ae6dd83")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR0103"
 			(at 78.74 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -10068,7 +10068,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR079")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -10085,7 +10085,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4e4787d-e973-4458-b508-737956655cac")
-		(property "Reference" "R23"
+		(property "Reference" "R59"
 			(at 39.116 192.532 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10149,7 +10149,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R23")
+					(reference "R59")
 					(unit 1)
 				)
 			)
@@ -10167,7 +10167,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e659ab94-0b57-496a-939b-55ca6399d54f")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR096"
 			(at 44.45 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -10227,7 +10227,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR072")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -10245,7 +10245,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e688cdce-f6cc-4159-9139-a5bdcac22a77")
-		(property "Reference" "#PWR097"
+		(property "Reference" "#PWR0121"
 			(at 220.98 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -10305,7 +10305,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR097")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -10323,7 +10323,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea0d0f67-c349-4ff7-985d-840ada88c84c")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR0117"
 			(at 189.23 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -10383,7 +10383,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR093")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -10401,7 +10401,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed115259-757b-4145-bc20-799fddfb1355")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR094"
 			(at 44.45 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10461,7 +10461,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR070")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -10478,7 +10478,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee0ea923-25da-42f9-a3db-55799c361918")
-		(property "Reference" "R40"
+		(property "Reference" "R76"
 			(at 190.246 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10542,7 +10542,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R40")
+					(reference "R76")
 					(unit 1)
 				)
 			)
@@ -10560,7 +10560,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f5b408ee-2256-40dd-8ee9-6de592c6017c")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR0130"
 			(at 326.39 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -10620,7 +10620,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR0106")
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -10638,7 +10638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8a19300-9e76-4c48-b51a-9fa7ac91f77f")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR0104"
 			(at 83.82 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -10698,7 +10698,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR080")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -10715,7 +10715,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f92f4a2b-daae-45c7-84ba-4a2d2db795e3")
-		(property "Reference" "R36"
+		(property "Reference" "R72"
 			(at 150.876 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10779,7 +10779,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R36")
+					(reference "R72")
 					(unit 1)
 				)
 			)
@@ -10797,7 +10797,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9c5266c-e8e3-485e-8202-fa5676792361")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR0126"
 			(at 262.89 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10857,7 +10857,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "#PWR0102")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -10874,7 +10874,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fcebe205-9559-4aaa-92aa-acd0fbbccbaf")
-		(property "Reference" "R34"
+		(property "Reference" "R70"
 			(at 131.826 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10938,7 +10938,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R34")
+					(reference "R70")
 					(unit 1)
 				)
 			)
@@ -10955,7 +10955,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fea2f674-3b4f-4105-af88-e2fa1505480b")
-		(property "Reference" "R38"
+		(property "Reference" "R74"
 			(at 168.656 184.912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11019,7 +11019,7 @@
 		(instances
 			(project "FanControllerMCUV1"
 				(path "/53af5e8b-04f3-48cf-aed2-4eeef279621b/72e5ebbb-4e25-415c-b065-7814ec49e9f9"
-					(reference "R38")
+					(reference "R74")
 					(unit 1)
 				)
 			)

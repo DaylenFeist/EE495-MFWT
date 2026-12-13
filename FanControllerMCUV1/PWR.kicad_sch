@@ -2168,12 +2168,6 @@
 		(uuid "036ecddb-d168-4bd3-b0be-e357bcf8e7e5")
 	)
 	(junction
-		(at 163.83 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "046ae78d-8131-43c7-a4f8-cf203fce0376")
-	)
-	(junction
 		(at 255.27 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2304,6 +2298,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0a5220d-84b2-4a5a-b034-20410c84a363")
+	)
+	(junction
+		(at 163.83 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb1186b9-63b1-4e98-94f7-85dff1d3b4e9")
 	)
 	(junction
 		(at 121.92 101.6)
@@ -2635,7 +2635,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 69.85) (xy 163.83 76.2)
+			(xy 163.83 63.5) (xy 163.83 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2745,16 +2745,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 76.2) (xy 163.83 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "650ac90a-4e6f-4dd6-9620-017486d33589")
-	)
-	(wire
-		(pts
 			(xy 251.46 25.4) (xy 255.27 25.4)
 		)
 		(stroke
@@ -2832,6 +2822,16 @@
 			(type default)
 		)
 		(uuid "74631aa6-f125-4ddb-81b2-dca12ade916e")
+	)
+	(wire
+		(pts
+			(xy 163.83 82.55) (xy 163.83 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75ccd8e8-c784-4e7c-912e-321207247efe")
 	)
 	(wire
 		(pts
@@ -3355,16 +3355,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 63.5) (xy 163.83 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "daa977ee-7853-4002-85d9-b45ff7adf28d")
-	)
-	(wire
-		(pts
 			(xy 210.82 50.8) (xy 193.04 50.8)
 		)
 		(stroke
@@ -3442,16 +3432,6 @@
 			(type default)
 		)
 		(uuid "f17bd37b-eb46-4339-b319-f0cddf4390c2")
-	)
-	(wire
-		(pts
-			(xy 163.83 82.55) (xy 163.83 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f498bb2b-6482-41d1-a403-dadf063137b3")
 	)
 	(wire
 		(pts
@@ -11573,7 +11553,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 40.64 185.928 90)
 			(hide yes)
 			(show_name no)
@@ -11809,7 +11789,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 189.23 52.578 90)
 			(hide yes)
 			(show_name no)
@@ -11888,7 +11868,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 189.23 20.828 90)
 			(hide yes)
 			(show_name no)
@@ -11967,7 +11947,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 189.23 33.528 90)
 			(hide yes)
 			(show_name no)
@@ -12205,7 +12185,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 189.23 71.628 90)
 			(hide yes)
 			(show_name no)
@@ -13425,7 +13405,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 189.23 27.178 90)
 			(hide yes)
 			(show_name no)
@@ -13504,7 +13484,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 189.23 77.978 90)
 			(hide yes)
 			(show_name no)
@@ -13583,7 +13563,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 189.23 90.678 90)
 			(hide yes)
 			(show_name no)
@@ -13821,7 +13801,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 189.23 65.278 90)
 			(hide yes)
 			(show_name no)
@@ -14299,7 +14279,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 189.23 58.928 90)
 			(hide yes)
 			(show_name no)
@@ -14709,7 +14689,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 189.23 46.228 90)
 			(hide yes)
 			(show_name no)
@@ -14788,7 +14768,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 189.23 39.878 90)
 			(hide yes)
 			(show_name no)
@@ -14867,7 +14847,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 189.23 84.328 90)
 			(hide yes)
 			(show_name no)
