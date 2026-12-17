@@ -548,7 +548,7 @@
       "netlist": "",
       "plot": "../gerb/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../pictures/FanControllerMCUV1.1.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
